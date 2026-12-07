@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+campus_lost_found.db
+.streamlit/secrets.toml
